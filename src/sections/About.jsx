@@ -29,13 +29,14 @@ function About() {
             <div>
               <p className="grid-headtext">Hi, I'm Mostafa Belal</p>
               <p className="grid-subtext">
-                Full Stack Engineer experienced in developing scalable web
-                applications using Node.js, React, SQL, and MongoDB. Skilled in
-                designing RESTful APIs, implementing CI/CD pipelines, and
-                deploying modern containerized applications with Docker and
-                Vercel. Developed internal platforms that enhanced productivity
-                and operational efficiency, combining strong backend
-                architecture with responsive UI design.
+                Senior Full Stack Engineer with 5+ years of experience
+                delivering enterprise web platforms and safety-critical
+                automotive software. Currently building a multi-tenant,
+                white-label collaboration platform serving 50,000+ users at PwC
+                ETIC with React micro-frontends, NestJS, TypeScript, REST and
+                GraphQL APIs, and enterprise SSO. A background in ISO 26262
+                model-based design and embedded C/C++ brings strong discipline
+                in testing, traceability, and reliability.
               </p>
             </div>
           </div>
@@ -52,10 +53,11 @@ function About() {
             <div>
               <p className="grid-headtext">Tech Stack</p>
               <p className="grid-subtext">
-                Proficient in Node.js, Express, React, JavaScript, HTML, CSS,
-                RESTful APIs, SQL, MongoDB, PostgreSQL, Mongoose, Docker, Git,
-                GitHub, GitLab CI/CD, Vercel, Python, Java, C/C++, MATLAB,
-                Simulink, AUTOSAR, and ISO 26262.
+                Proficient in TypeScript, React, Next.js, micro-frontends,
+                NestJS, Node.js, Express, GraphQL, REST, .NET, FastAPI, SSO
+                (SAML 2.0, OAuth 2.0, OIDC), MySQL, PostgreSQL, MongoDB,
+                DynamoDB, Redis, Docker, GitLab CI/CD, AWS, Nginx, C/C++,
+                Python, MATLAB/Simulink, AUTOSAR, and ISO 26262.
               </p>
             </div>
           </div>

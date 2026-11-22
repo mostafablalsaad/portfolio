@@ -63,6 +63,45 @@ export const clientReviews = [
 
 export const myProjects = [
   {
+    title: "Gadobo.com – Flight & Hotel Booking Platform",
+    desc: "Owner-built flight and hotel booking platform built with Next.js and Node.js on AWS, with DynamoDB as the primary datastore.",
+    subdesc:
+      "Features Stripe multi-currency payments, hotel bidding logic, real-time Socket.IO notifications, and multilingual content in 7 languages including Arabic RTL.",
+    href: "https://gadobo.com",
+    texture: "/textures/project/project1.mp4",
+    logo: "/assets/project-logo3.png",
+    logoStyle: {
+      backgroundColor: "#0E1F38",
+      border: "0.2px solid #0E2D58",
+      boxShadow: "0px 0px 60px 0px #2F67B64D",
+    },
+    spotlight: "/assets/spotlight3.png",
+    tags: [
+      { id: 1, name: "Next.js", path: "/assets/Next.js.png" },
+      { id: 2, name: "Node.js", path: "/assets/Node.js.png" },
+      { id: 3, name: "TypeScript", path: "/assets/typescript.png" },
+    ],
+  },
+  {
+    title: "CareerPilot – AI Career Platform",
+    desc: "AI-powered career platform featuring LLM-driven CV-to-job matching and interview simulation.",
+    subdesc:
+      "Built with a FastAPI backend and a React frontend, using large language models to match candidate CVs to job descriptions and run realistic mock interviews.",
+    href: "https://github.com/mostafablalsaad",
+    texture: "/textures/project/project2.mp4",
+    logo: "/assets/project-logo4.png",
+    logoStyle: {
+      backgroundColor: "#0E1F38",
+      border: "0.2px solid #0E2D58",
+      boxShadow: "0px 0px 60px 0px #2F67B64D",
+    },
+    spotlight: "/assets/spotlight4.png",
+    tags: [
+      { id: 1, name: "React", path: "/assets/react.svg" },
+      { id: 2, name: "TypeScript", path: "/assets/typescript.png" },
+    ],
+  },
+  {
     title: "Recipe Generator & Meal Planner",
     desc: "Developed a comprehensive recipe generation and meal planning application using Node.js, React, and PostgreSQL. The system generates personalized recipes from ingredient input using Gemini Studio API integration.",
     subdesc:
@@ -225,33 +264,43 @@ export const calculateSizes = (isSmall, isMobile, isTablet) => {
 export const workExperiences = [
   {
     id: 1,
-    name: "VALEO Egypt",
-    pos: "Full Stack Engineer",
-    duration: "2025",
+    name: "PwC ETIC",
+    pos: "Senior Full Stack Engineer",
+    duration: "Apr 2026 - Present",
     title:
-      "Developed CoreALM, an internal task management system using Node.js, Express, and SQL, improving workflow visibility and productivity. Built and deployed REST APIs with scalable database design. Automated build and deployment pipelines using Docker and GitLab CI/CD. Collaborated in Agile sprints to deliver internal web solutions used across departments.",
-    icon: "/assets/Valeo-Logo.png",
+      "Building an enterprise huddle and team-alignment platform serving 50,000+ users, live-streaming sessions and surfacing tickets, KPIs and plans in one view. Architected the frontend as a React micro-frontend npm package embedded by multiple host apps, implemented enterprise SSO (SAML 2.0 / OpenID Connect) with silent refresh-token rotation, and built NestJS (TypeScript) services exposing a shared REST and GraphQL contract. Designed a runtime configuration layer so new multi-tenant, white-label clients onboard with no code changes.",
+    icon: "/assets/pwc.png",
     animation: "victory",
   },
   {
     id: 2,
-    name: "VALEO",
-    pos: "Model-Based Design Engineer",
-    duration: "2022-2024",
+    name: "Valeo",
+    pos: "Full Stack Engineer",
+    duration: "2025 - 2026",
     title:
-      "Led development of Automatic Emergency Braking (AEB) using MATLAB/Simulink and TargetLink. Performed MIL/SIL validation and integration within AUTOSAR architecture. Ensured compliance with ISO 26262 functional safety standards. Coordinated with testing and validation teams to ensure feature reliability.",
+      "Developed CoreALM, an internal task and lifecycle management platform (Node.js, Express, SQL), improving workflow visibility across teams. Designed RESTful APIs on a normalized relational schema, automated build and deployment with Docker and GitLab CI/CD, and delivered internal web solutions used by 20,000+ users globally in Agile/Scrum sprints.",
     icon: "/assets/Valeo-Logo.png",
     animation: "clapping",
   },
   {
     id: 3,
-    name: "ELARABY Group",
-    pos: "Embedded Software Engineer",
-    duration: "2021-2022",
+    name: "Valeo",
+    pos: "Model-Based Design Engineer",
+    duration: "2022 - 2024",
     title:
-      "Developed firmware for smart coffee makers using C/C++ on STM32 microcontrollers. Implemented real-time control logic and user interface features for reliability and safety. Optimized code performance for efficient power and resource management.",
+      "Led development of the Automatic Emergency Braking (AEB) feature using MATLAB/Simulink and TargetLink, from model design to auto-generated production code. Performed MIL/SIL verification reaching 100% execution, 96% condition/decision and 83% MC/DC coverage, integrated components within AUTOSAR, and ensured ISO 26262 compliance with full requirements-to-test traceability.",
+    icon: "/assets/Valeo-Logo.png",
+    animation: "clapping",
+  },
+  {
+    id: 4,
+    name: "Elaraby Group",
+    pos: "Embedded Software Engineer",
+    duration: "2021 - 2022",
+    title:
+      "Developed C/C++ firmware on STM32 microcontrollers for smart coffee makers, covering real-time control logic and the user interface, and optimized firmware for lower power consumption and leaner memory/CPU usage on resource-constrained hardware.",
     icon: "/assets/elaraby-group.png",
-    animation: "salute",
+    animation: "victory",
   },
 ];
 
@@ -266,31 +315,93 @@ export const contactInfo = {
 
 export const skills = [
   {
-    category: "Web Development",
+    category: "Languages",
     technologies: [
-      "Node.js",
-      "Express",
-      "React",
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "RESTful APIs",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "SQL",
+      "C#",
+      "C/C++",
+      "Python",
+      "MATLAB",
     ],
   },
   {
+    category: "Frontend",
+    technologies: [
+      "React",
+      "Next.js",
+      "Micro-Frontends",
+      "npm Component Packages",
+      "CSS Modules",
+      "HTML5",
+      "Responsive UI",
+    ],
+  },
+  {
+    category: "Backend",
+    technologies: [
+      "NestJS",
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "GraphQL",
+      ".NET",
+      "FastAPI",
+      "Clean Architecture",
+      "Microservices",
+      "BFF",
+    ],
+  },
+  {
+    category: "Auth & Security",
+    technologies: ["SSO", "SAML 2.0", "OAuth 2.0", "OpenID Connect", "JWT", "RBAC"],
+  },
+  {
     category: "Databases",
-    technologies: ["SQL", "MongoDB", "PostgreSQL", "Mongoose"],
+    technologies: [
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "DynamoDB",
+      "Redis",
+      "Schema Design",
+      "Query Optimization",
+    ],
   },
   {
-    category: "DevOps Tools",
-    technologies: ["Docker", "Git", "GitHub", "GitLab CI/CD", "Vercel"],
+    category: "DevOps & Cloud",
+    technologies: [
+      "Docker",
+      "GitLab CI/CD",
+      "Git",
+      "AWS (EC2, S3, IAM)",
+      "Nginx",
+      "Linux",
+      "SonarQube",
+    ],
   },
   {
-    category: "Programming Languages",
-    technologies: ["Python", "Java", "C/C++"],
+    category: "Practices",
+    technologies: [
+      "Agile / Scrum",
+      "Multi-Tenant Design",
+      "SOLID",
+      "Code Review",
+      "Unit & Integration Testing",
+      "System Design",
+    ],
   },
   {
-    category: "Model-Based Design Tools",
-    technologies: ["MATLAB", "Simulink", "AUTOSAR", "ISO 26262"],
+    category: "Automotive / Embedded",
+    technologies: [
+      "MATLAB/Simulink",
+      "TargetLink",
+      "AUTOSAR",
+      "ISO 26262",
+      "MIL/SIL Testing",
+      "STM32",
+      "Firmware",
+    ],
   },
 ];

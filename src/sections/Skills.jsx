@@ -174,7 +174,7 @@ const SkillsCanvas = () => {
             scale={[1.1, 1.1, 1.1]}
           />
           <SkillText position={[-2, -3, 0]} color="#3178c6">
-            JavaScript
+            TypeScript
           </SkillText>
 
           <AnimatedOctahedron
@@ -239,7 +239,7 @@ const SkillsCanvas = () => {
             scale={[1, 1, 1]}
           />
           <SkillText position={[-2, 5, 0]} color="#ff9ff3">
-            Java
+            NestJS
           </SkillText>
 
           <AnimatedOctahedron
@@ -295,7 +295,7 @@ const SkillsCanvas = () => {
             scale={[0.9, 0.9, 0.9]}
           />
           <SkillText position={[7, 0, 0]} color="#10b981">
-            Vercel
+            AWS
           </SkillText>
 
           <AnimatedBox
@@ -313,7 +313,7 @@ const SkillsCanvas = () => {
             scale={[0.7, 0.7, 0.7]}
           />
           <SkillText position={[-3, 6, 0]} color="#ef4444">
-            RESTful APIs
+            Next.js
           </SkillText>
 
           <AnimatedBox
@@ -322,7 +322,7 @@ const SkillsCanvas = () => {
             scale={[0.7, 0.7, 0.7]}
           />
           <SkillText position={[3, 6, 0]} color="#06b6d4">
-            Mongoose
+            GraphQL
           </SkillText>
         </Suspense>
       </Canvas>
@@ -369,27 +369,27 @@ const Skills = () => {
               </h3>
               <ul className="space-y-2 text-white-600">
                 <li>
-                  • Full Stack Engineer with experience in Node.js, React, and
-                  modern web technologies
+                  • Senior Full Stack Engineer with 5+ years building enterprise
+                  platforms used by 50,000+ users
                 </li>
                 <li>
-                  • Expertise in developing scalable web applications and
-                  RESTful APIs
+                  • React micro-frontend architecture published as reusable npm
+                  packages
                 </li>
                 <li>
-                  • Strong background in database design with SQL, MongoDB, and
-                  PostgreSQL
+                  • NestJS / Node.js services with layered architecture exposing
+                  REST and GraphQL APIs
                 </li>
                 <li>
-                  • Experience with Docker containerization and CI/CD pipeline
-                  implementation
+                  • Enterprise SSO with SAML 2.0, OAuth 2.0 / OpenID Connect and
+                  multi-tenant, white-label configuration
                 </li>
                 <li>
-                  • Model-Based Design expertise with MATLAB/Simulink and
-                  automotive systems
+                  • SQL and NoSQL data design, Docker, GitLab CI/CD and AWS
                 </li>
                 <li>
-                  • ISO 26262 compliance and safety-critical systems development
+                  • ISO 26262 model-based design and embedded C/C++ background
+                  bringing rigor in testing and reliability
                 </li>
               </ul>
             </div>

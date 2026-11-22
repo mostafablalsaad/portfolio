@@ -38,7 +38,7 @@ function Hero() {
         <p className="sm:text-3xl text-xl font-medium text-white text-center font-generalsans">
           Hi, I am Mostafa Belal <span className="waving-hand">👋</span>
         </p>
-        <p className="hero_tag text-gray_gradient">Full Stack Engineer</p>
+        <p className="hero_tag text-gray_gradient">Senior Full Stack Engineer</p>
       </div>
       <div className="w-full h-full absolute inset-0">
         <Leva hidden />
@@ -73,13 +73,20 @@ function Hero() {
           </Suspense>
         </Canvas>
       </div>
-      <div className="absolute bottom-7 left-0 right-0 w-full z-10 c-space">
+      <div className="absolute bottom-7 left-0 right-0 w-full z-10 c-space flex sm:flex-row flex-col gap-3">
         <a href="#about" className="w-fit">
           <ButtonHero
             name="Let's work together"
             isBeam
             containerClass="sm:w-fit w-full sm:min-w-96"
           />
+        </a>
+        <a
+          href="/assets/Mostafa_Belal_Saad_CV.pdf"
+          download="Mostafa_Belal_Saad_CV.pdf"
+          className="w-fit"
+        >
+          <ButtonHero name="Download CV" containerClass="sm:w-fit w-full sm:min-w-60" />
         </a>
       </div>
     </section>
