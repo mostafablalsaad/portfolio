@@ -103,9 +103,9 @@ export const myProjects = [
   },
   {
     title: "Recipe Generator & Meal Planner",
-    desc: "Developed a comprehensive recipe generation and meal planning application using Node.js, React, and PostgreSQL. The system generates personalized recipes from ingredient input using Gemini Studio API integration.",
+    desc: "Recipe generation application built with Node.js, Express, EJS, and PostgreSQL. It generates recipes from the ingredients a user enters, using the Gemini API.",
     subdesc:
-      "Implemented recipe saving and retrieval functionality with dynamic content rendering. Built responsive user interface with React and designed scalable database architecture using PostgreSQL. Integrated external API for recipe generation and implemented user authentication system.",
+      "Users can save, rate, and delete recipes. Pages are server-rendered with EJS, and saved recipes are stored in PostgreSQL.",
     href: "https://github.com/mostafablalsaad/Recipe-planner",
     texture: "/textures/project/project1.mp4",
     logo: "/assets/project-logo1.png",
@@ -120,11 +120,6 @@ export const myProjects = [
         id: 1,
         name: "Node.js",
         path: "/assets/Node.js.png",
-      },
-      {
-        id: 2,
-        name: "React",
-        path: "/assets/react.svg",
       },
       {
         id: 3,
