@@ -369,7 +369,7 @@ const Skills = () => {
               </h3>
               <ul className="space-y-2 text-white-600">
                 <li>
-                  • Senior Full Stack Engineer with 5+ years building enterprise
+                  • Senior Full Stack Engineer building enterprise
                   platforms used by 50,000+ users
                 </li>
                 <li>

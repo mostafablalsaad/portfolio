@@ -29,7 +29,7 @@ function About() {
             <div>
               <p className="grid-headtext">Hi, I'm Mostafa Belal</p>
               <p className="grid-subtext">
-                Senior Full Stack Engineer with 5+ years of experience
+                Senior Full Stack Engineer with 4+ years of experience
                 delivering enterprise web platforms and safety-critical
                 automotive software. Currently building a multi-tenant,
                 white-label collaboration platform serving 50,000+ users at PwC

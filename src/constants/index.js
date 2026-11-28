@@ -271,7 +271,7 @@ export const workExperiences = [
     id: 2,
     name: "Valeo",
     pos: "Full Stack Engineer",
-    duration: "2025 - 2026",
+    duration: "May 2025 - Apr 2026",
     title:
       "Developed CoreALM, an internal task and lifecycle management platform (Node.js, Express, SQL), improving workflow visibility across teams. Designed RESTful APIs on a normalized relational schema, automated build and deployment with Docker and GitLab CI/CD, and delivered internal web solutions used by 20,000+ users globally in Agile/Scrum sprints.",
     icon: "/assets/Valeo-Logo.png",
@@ -281,7 +281,7 @@ export const workExperiences = [
     id: 3,
     name: "Valeo",
     pos: "Model-Based Design Engineer",
-    duration: "2022 - 2024",
+    duration: "Dec 2022 - Apr 2025",
     title:
       "Led development of the Automatic Emergency Braking (AEB) feature using MATLAB/Simulink and TargetLink, from model design to auto-generated production code. Performed MIL/SIL verification reaching 100% execution, 96% condition/decision and 83% MC/DC coverage, integrated components within AUTOSAR, and ensured ISO 26262 compliance with full requirements-to-test traceability.",
     icon: "/assets/Valeo-Logo.png",
@@ -291,7 +291,7 @@ export const workExperiences = [
     id: 4,
     name: "Elaraby Group",
     pos: "Embedded Software Engineer",
-    duration: "2021 - 2022",
+    duration: "May 2022 - Dec 2022",
     title:
       "Developed C/C++ firmware on STM32 microcontrollers for smart coffee makers, covering real-time control logic and the user interface, and optimized firmware for lower power consumption and leaner memory/CPU usage on resource-constrained hardware.",
     icon: "/assets/elaraby-group.png",
