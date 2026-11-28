@@ -54,7 +54,7 @@ function About() {
               <p className="grid-headtext">Tech Stack</p>
               <p className="grid-subtext">
                 Proficient in TypeScript, React, Next.js, micro-frontends,
-                NestJS, Node.js, Express, GraphQL, REST, .NET, FastAPI, SSO
+                NestJS, Node.js, Express, GraphQL, REST, FastAPI, SSO
                 (SAML 2.0, OAuth 2.0, OIDC), MySQL, PostgreSQL, MongoDB,
                 DynamoDB, Redis, Docker, GitLab CI/CD, AWS, Nginx, C/C++,
                 Python, MATLAB/Simulink, AUTOSAR, and ISO 26262.
